@@ -7,7 +7,7 @@
       "en" : "Digital Objects Ontology (Beta)"
     },
     "iri" : "https://digital.ceh.ac.uk/ontology/doo",
-    "version" : "0.3.3",
+    "version" : "0.3.4",
     "author" : [ "_:genid2147483650" ],
     "description" : {
       "en" : "[Disclaimer: this is a beta version of the Digital Objects Ontology. The namespace has not yet been assigned.] This ontology allows describing diverse research outputs (articles, datasets, methods, workflows, etc.), the projects that allowed the creation of the outputs, the grants that funded the projects, the environmental monitoring facilities, programmes and networks that provided the data, the people and organisations who contributed to the projects and outputs, and their roles."
@@ -33,16 +33,16 @@
         "value" : "https://raw.githubusercontent.com/NERC-CEH/digital-objects-ontology/refs/heads/main/ontology/diagrams/digital_objects_ontology.png",
         "type" : "iri"
       } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "_:genid2147483650",
-        "type" : "label"
-      } ],
       "funding" : [ {
         "identifier" : "funding",
         "language" : "undefined",
         "value" : "NE/Y006208/1",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "_:genid2147483650",
         "type" : "label"
       } ],
       "created" : [ {
@@ -51,16 +51,16 @@
         "value" : "2025-08-18",
         "type" : "label"
       } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "0.3.4",
+        "type" : "label"
+      } ],
       "abstract" : [ {
         "identifier" : "abstract",
         "language" : "en",
         "value" : "A complex web of people, places, tools and funding underpins environmental science research, and this landscape is welcoming an ever-broader range of research output types that goes far beyond written publications and datasets. Community engagement events, software, scientific models and laboratory protocols, to name but a few, can now be recorded in online catalogues and along with metadata.  Describing and connecting research outputs robustly is key to making them discoverable and reusable by humans and machines, which benefits researchers and the scientific community by increasing the impact and reach of research outputs, showcasing existing infrastructure and encouraging multidisciplinary collaboration. At the UK Centre for Ecology & Hydrology (UKCEH) we have developed the Digital Objects Ontology (DOO) to improve how environmental research outputs are described and connected in online catalogues.",
-        "type" : "label"
-      } ],
-      "versionInfo" : [ {
-        "identifier" : "versionInfo",
-        "language" : "undefined",
-        "value" : "0.3.3",
         "type" : "label"
       } ],
       "title" : [ {
@@ -78,12 +78,12 @@
       "contributor" : [ {
         "identifier" : "contributor",
         "language" : "undefined",
-        "value" : "_:genid2147483649",
+        "value" : "_:genid2147483648",
         "type" : "label"
       }, {
         "identifier" : "contributor",
         "language" : "undefined",
-        "value" : "_:genid2147483648",
+        "value" : "_:genid2147483649",
         "type" : "label"
       } ],
       "preferredNamespacePrefix" : [ {
@@ -95,7 +95,7 @@
       "modified" : [ {
         "identifier" : "modified",
         "language" : "undefined",
-        "value" : "2026-10-05",
+        "value" : "2026-12-14",
         "type" : "label"
       } ],
       "publisher" : [ {
@@ -104,17 +104,17 @@
         "value" : "_:genid2147483651",
         "type" : "label"
       } ],
-      "codeRepository" : [ {
-        "identifier" : "codeRepository",
-        "language" : "undefined",
-        "value" : "https://github.com/NERC-CEH/digital-objects-ontology",
-        "type" : "iri"
-      } ],
       "preferredNamespaceUri" : [ {
         "identifier" : "preferredNamespaceUri",
         "language" : "undefined",
         "value" : "https://digital.ceh.ac.uk/ontology/doo/",
         "type" : "label"
+      } ],
+      "codeRepository" : [ {
+        "identifier" : "codeRepository",
+        "language" : "undefined",
+        "value" : "https://github.com/NERC-CEH/digital-objects-ontology",
+        "type" : "iri"
       } ],
       "issued" : [ {
         "identifier" : "issued",
@@ -133,10 +133,10 @@
   "namespace" : [ ],
   "class" : [ {
     "id" : "0",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "4",
     "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:unionOf"
   }, {
     "id" : "12",
     "type" : "owl:Class"
@@ -174,7 +174,7 @@
     "id" : "3",
     "type" : "owl:Class"
   }, {
-    "id" : "1",
+    "id" : "5",
     "type" : "owl:Class"
   }, {
     "id" : "40",
@@ -186,7 +186,7 @@
     "id" : "17",
     "type" : "owl:unionOf"
   }, {
-    "id" : "2",
+    "id" : "4",
     "type" : "owl:Class"
   }, {
     "id" : "43",
@@ -225,7 +225,7 @@
     "id" : "60",
     "type" : "owl:Class"
   }, {
-    "id" : "5",
+    "id" : "1",
     "type" : "owl:Class"
   }, {
     "id" : "65",
@@ -243,47 +243,22 @@
     "id" : "10",
     "type" : "owl:Class"
   }, {
-    "id" : "93",
-    "type" : "owl:Class"
-  }, {
     "id" : "36",
     "type" : "owl:Class"
   }, {
     "id" : "37",
     "type" : "owl:Class"
   }, {
-    "id" : "7",
-    "type" : "owl:unionOf"
-  }, {
     "id" : "67",
     "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:unionOf"
   }, {
     "id" : "48",
     "type" : "owl:Class"
   } ],
   "classAttribute" : [ {
-    "iri" : "https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringFeature",
-    "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-    "instances" : 0,
-    "annotations" : {
-      "isDefinedBy" : [ {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "https://digital.ceh.ac.uk/ontology/doo",
-        "type" : "iri"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "EnvironmentalMonitoringFeature"
-    },
-    "union" : [ "2", "3" ],
-    "comment" : {
-      "en" : "An abstract base class for environmental monitoring features in the real world. Must be specialised into one of its subclasses."
-    },
-    "attributes" : [ "union", "external" ],
-    "id" : "0",
-    "superClasses" : [ "1" ]
-  }, {
     "iri" : "http://purl.org/spar/scoro/AuthorshipRole",
     "baseIri" : "http://purl.org/spar/scoro",
     "instances" : 0,
@@ -341,20 +316,6 @@
         "IRI-based" : "senior-author"
       }
     }, {
-      "iri" : "http://purl.org/spar/scoro/consortium-author",
-      "baseIri" : "http://purl.org/spar/scoro",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "http://purl.org/spar/scoro",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "consortium-author"
-      }
-    }, {
       "iri" : "http://purl.org/spar/scoro/principal-author",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
@@ -367,6 +328,20 @@
       },
       "labels" : {
         "IRI-based" : "principal-author"
+      }
+    }, {
+      "iri" : "http://purl.org/spar/scoro/consortium-author",
+      "baseIri" : "http://purl.org/spar/scoro",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "http://purl.org/spar/scoro",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "consortium-author"
       }
     }, {
       "iri" : "http://purl.org/spar/scoro/article-guarantor",
@@ -398,8 +373,30 @@
       }
     } ],
     "attributes" : [ "external" ],
-    "id" : "4",
-    "superClasses" : [ "5" ]
+    "id" : "0",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringFeature",
+    "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://digital.ceh.ac.uk/ontology/doo",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EnvironmentalMonitoringFeature"
+    },
+    "union" : [ "4", "5" ],
+    "comment" : {
+      "en" : "An abstract base class for environmental monitoring features in the real world. Must be specialised into one of its subclasses."
+    },
+    "attributes" : [ "union", "external" ],
+    "id" : "2",
+    "superClasses" : [ "3" ]
   }, {
     "iri" : "http://www.w3.org/2004/02/skos/core#Concept",
     "baseIri" : "http://www.w3.org/2004/02/skos/core",
@@ -479,8 +476,8 @@
     }
   }, {
     "instances" : 0,
-    "union" : [ "2", "3" ],
-    "attributes" : [ "anonymous", "union" ],
+    "union" : [ "4", "5" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "29"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
@@ -533,6 +530,24 @@
     "attributes" : [ "external" ],
     "id" : "18"
   }, {
+    "iri" : "http://www.w3.org/ns/dcat#Resource",
+    "baseIri" : "http://www.w3.org/ns/dcat",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/dcat",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Resource"
+    },
+    "subClasses" : [ "10", "2", "7", "37" ],
+    "attributes" : [ "external" ],
+    "id" : "3"
+  }, {
     "iri" : "https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringFacility",
     "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
     "instances" : 0,
@@ -552,39 +567,21 @@
       "en" : "A facility that provides the physical or digital infrastructure required to acquire, process, or manage observations or measurements of environmental properties, such as physical, chemical, or biological parameters."
     },
     "attributes" : [ "external" ],
-    "id" : "3"
-  }, {
-    "iri" : "http://www.w3.org/ns/dcat#Resource",
-    "baseIri" : "http://www.w3.org/ns/dcat",
-    "instances" : 0,
-    "annotations" : {
-      "isDefinedBy" : [ {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/dcat",
-        "type" : "iri"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "Resource"
-    },
-    "subClasses" : [ "10", "0", "7", "37" ],
-    "attributes" : [ "external" ],
-    "id" : "1"
+    "id" : "5"
   }, {
     "instances" : 0,
     "union" : [ "10", "37" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "40"
   }, {
     "instances" : 0,
     "union" : [ "9", "33" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "41"
   }, {
     "instances" : 0,
     "union" : [ "42", "18" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "17"
   }, {
     "iri" : "https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringNetwork",
@@ -606,11 +603,11 @@
       "en" : "A set of environmental monitoring facilities (and/or other networks) collected under a common purpose, design, or coordination framework to support systematic environmental observation or measurement"
     },
     "attributes" : [ "external" ],
-    "id" : "2"
+    "id" : "4"
   }, {
     "instances" : 0,
     "union" : [ "36", "26" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "43"
   }, {
     "iri" : "http://purl.org/cerif/frapo/FundingAgency",
@@ -650,12 +647,12 @@
   }, {
     "instances" : 0,
     "union" : [ "9", "33" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "46"
   }, {
     "instances" : 0,
     "union" : [ "36", "26" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "47"
   }, {
     "iri" : "http://www.w3.org/ns/prov#Agent",
@@ -812,7 +809,7 @@
     } ],
     "attributes" : [ "external" ],
     "id" : "54",
-    "superClasses" : [ "5" ]
+    "superClasses" : [ "1" ]
   }, {
     "iri" : "http://purl.org/spar/pro/RoleInTime",
     "baseIri" : "http://purl.org/spar/pro",
@@ -986,20 +983,6 @@
         "IRI-based" : "journalist"
       }
     }, {
-      "iri" : "http://purl.org/spar/pro/production-editor",
-      "baseIri" : "http://purl.org/spar/pro",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "http://purl.org/spar/pro",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "production-editor"
-      }
-    }, {
       "iri" : "http://purl.org/spar/pro/series-editor",
       "baseIri" : "http://purl.org/spar/pro",
       "annotations" : {
@@ -1012,6 +995,20 @@
       },
       "labels" : {
         "IRI-based" : "series-editor"
+      }
+    }, {
+      "iri" : "http://purl.org/spar/pro/production-editor",
+      "baseIri" : "http://purl.org/spar/pro",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "http://purl.org/spar/pro",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "production-editor"
       }
     }, {
       "iri" : "http://purl.org/spar/pro/copyright-owner",
@@ -1140,6 +1137,20 @@
         "IRI-based" : "copy-editor"
       }
     }, {
+      "iri" : "http://purl.org/spar/pro/author",
+      "baseIri" : "http://purl.org/spar/pro",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "http://purl.org/spar/pro",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "author"
+      }
+    }, {
       "iri" : "http://purl.org/spar/pro/deputy-editor",
       "baseIri" : "http://purl.org/spar/pro",
       "annotations" : {
@@ -1166,20 +1177,6 @@
       },
       "labels" : {
         "IRI-based" : "reviewer"
-      }
-    }, {
-      "iri" : "http://purl.org/spar/pro/author",
-      "baseIri" : "http://purl.org/spar/pro",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "http://purl.org/spar/pro",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "author"
       }
     }, {
       "iri" : "http://purl.org/spar/pro/senior-editor",
@@ -1296,7 +1293,7 @@
     } ],
     "attributes" : [ "external" ],
     "id" : "59",
-    "superClasses" : [ "5" ]
+    "superClasses" : [ "1" ]
   }, {
     "iri" : "http://purl.org/spar/scoro/EducationalRole",
     "baseIri" : "http://purl.org/spar/scoro",
@@ -1399,7 +1396,7 @@
     } ],
     "attributes" : [ "external" ],
     "id" : "60",
-    "superClasses" : [ "5" ]
+    "superClasses" : [ "1" ]
   }, {
     "iri" : "http://purl.org/spar/pro/Role",
     "baseIri" : "http://purl.org/spar/pro",
@@ -1415,9 +1412,9 @@
     "label" : {
       "IRI-based" : "Role"
     },
-    "subClasses" : [ "4", "67", "65", "59", "60", "63", "54", "57" ],
+    "subClasses" : [ "0", "67", "65", "59", "60", "63", "54", "57" ],
     "attributes" : [ "external" ],
-    "id" : "5"
+    "id" : "1"
   }, {
     "iri" : "http://purl.org/spar/scoro/DataRole",
     "baseIri" : "http://purl.org/spar/scoro",
@@ -1434,20 +1431,6 @@
       "IRI-based" : "DataRole"
     },
     "individuals" : [ {
-      "iri" : "http://purl.org/spar/scoro/embargo-controller",
-      "baseIri" : "http://purl.org/spar/scoro",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "http://purl.org/spar/scoro",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "embargo-controller"
-      }
-    }, {
       "iri" : "http://purl.org/spar/scoro/data-user",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
@@ -1462,7 +1445,7 @@
         "IRI-based" : "data-user"
       }
     }, {
-      "iri" : "http://purl.org/spar/scoro/repository-manager",
+      "iri" : "http://purl.org/spar/scoro/embargo-controller",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
         "isDefinedBy" : [ {
@@ -1473,7 +1456,7 @@
         } ]
       },
       "labels" : {
-        "IRI-based" : "repository-manager"
+        "IRI-based" : "embargo-controller"
       }
     }, {
       "iri" : "http://purl.org/spar/scoro/data-creator",
@@ -1490,6 +1473,20 @@
         "IRI-based" : "data-creator"
       }
     }, {
+      "iri" : "http://purl.org/spar/scoro/repository-manager",
+      "baseIri" : "http://purl.org/spar/scoro",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "http://purl.org/spar/scoro",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "repository-manager"
+      }
+    }, {
       "iri" : "http://purl.org/spar/scoro/data-curator",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
@@ -1504,7 +1501,7 @@
         "IRI-based" : "data-curator"
       }
     }, {
-      "iri" : "http://purl.org/spar/scoro/data-manager",
+      "iri" : "http://purl.org/spar/scoro/access-provider",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
         "isDefinedBy" : [ {
@@ -1515,7 +1512,7 @@
         } ]
       },
       "labels" : {
-        "IRI-based" : "data-manager"
+        "IRI-based" : "access-provider"
       }
     }, {
       "iri" : "http://purl.org/spar/scoro/curator",
@@ -1532,7 +1529,7 @@
         "IRI-based" : "curator"
       }
     }, {
-      "iri" : "http://purl.org/spar/scoro/access-provider",
+      "iri" : "http://purl.org/spar/scoro/data-manager",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
         "isDefinedBy" : [ {
@@ -1543,7 +1540,7 @@
         } ]
       },
       "labels" : {
-        "IRI-based" : "access-provider"
+        "IRI-based" : "data-manager"
       }
     }, {
       "iri" : "http://purl.org/spar/scoro/data-publisher",
@@ -1576,7 +1573,7 @@
     } ],
     "attributes" : [ "external" ],
     "id" : "65",
-    "superClasses" : [ "5" ]
+    "superClasses" : [ "1" ]
   }, {
     "iri" : "https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringProgramme",
     "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
@@ -1670,20 +1667,6 @@
         "IRI-based" : "co-investigator"
       }
     }, {
-      "iri" : "http://purl.org/spar/scoro/collaborator",
-      "baseIri" : "http://purl.org/spar/scoro",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "http://purl.org/spar/scoro",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "collaborator"
-      }
-    }, {
       "iri" : "http://purl.org/spar/scoro/scholar",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
@@ -1696,6 +1679,20 @@
       },
       "labels" : {
         "IRI-based" : "scholar"
+      }
+    }, {
+      "iri" : "http://purl.org/spar/scoro/collaborator",
+      "baseIri" : "http://purl.org/spar/scoro",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "http://purl.org/spar/scoro",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "collaborator"
       }
     }, {
       "iri" : "http://purl.org/spar/scoro/research-student",
@@ -1826,7 +1823,7 @@
     } ],
     "attributes" : [ "external" ],
     "id" : "63",
-    "superClasses" : [ "5" ]
+    "superClasses" : [ "1" ]
   }, {
     "iri" : "http://purl.org/spar/scoro/FinancialRole",
     "baseIri" : "http://purl.org/spar/scoro",
@@ -1885,20 +1882,6 @@
         "IRI-based" : "contractor"
       }
     }, {
-      "iri" : "http://purl.org/spar/scoro/accountant",
-      "baseIri" : "http://purl.org/spar/scoro",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "http://purl.org/spar/scoro",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "accountant"
-      }
-    }, {
       "iri" : "http://purl.org/spar/scoro/supplier",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
@@ -1911,6 +1894,20 @@
       },
       "labels" : {
         "IRI-based" : "supplier"
+      }
+    }, {
+      "iri" : "http://purl.org/spar/scoro/accountant",
+      "baseIri" : "http://purl.org/spar/scoro",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "http://purl.org/spar/scoro",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "accountant"
       }
     }, {
       "iri" : "http://purl.org/spar/scoro/purchaser",
@@ -1927,20 +1924,6 @@
         "IRI-based" : "purchaser"
       }
     }, {
-      "iri" : "http://purl.org/spar/scoro/financial-controller",
-      "baseIri" : "http://purl.org/spar/scoro",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "http://purl.org/spar/scoro",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "financial-controller"
-      }
-    }, {
       "iri" : "http://purl.org/spar/scoro/sponsor",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
@@ -1953,6 +1936,20 @@
       },
       "labels" : {
         "IRI-based" : "sponsor"
+      }
+    }, {
+      "iri" : "http://purl.org/spar/scoro/financial-controller",
+      "baseIri" : "http://purl.org/spar/scoro",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "http://purl.org/spar/scoro",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "financial-controller"
       }
     }, {
       "iri" : "http://purl.org/spar/scoro/owner",
@@ -2013,7 +2010,7 @@
     } ],
     "attributes" : [ "external" ],
     "id" : "57",
-    "superClasses" : [ "5" ]
+    "superClasses" : [ "1" ]
   }, {
     "iri" : "https://ceh.ac.uk/method-metadata-ontology/Method",
     "baseIri" : "https://ceh.ac.uk/method-metadata-ontology",
@@ -2031,116 +2028,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "10",
-    "superClasses" : [ "1" ]
-  }, {
-    "iri" : "https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation",
-    "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-    "instances" : 0,
-    "annotations" : {
-      "isDefinedBy" : [ {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "https://digital.ceh.ac.uk/ontology/doo",
-        "type" : "iri"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "SpatialRepresentation",
-      "en" : "spatial representation"
-    },
-    "individuals" : [ {
-      "iri" : "https://digital.ceh.ac.uk/ontology/doo/textTable",
-      "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "https://digital.ceh.ac.uk/ontology/doo",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "textTable",
-        "en" : "text table"
-      }
-    }, {
-      "iri" : "https://digital.ceh.ac.uk/ontology/doo/video",
-      "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "https://digital.ceh.ac.uk/ontology/doo",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "video",
-        "en" : "video"
-      }
-    }, {
-      "iri" : "https://digital.ceh.ac.uk/ontology/doo/grid",
-      "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "https://digital.ceh.ac.uk/ontology/doo",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "grid",
-        "en" : "grid"
-      }
-    }, {
-      "iri" : "https://digital.ceh.ac.uk/ontology/doo/stereoModel",
-      "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "https://digital.ceh.ac.uk/ontology/doo",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "stereoModel",
-        "en" : "stereo model"
-      }
-    }, {
-      "iri" : "https://digital.ceh.ac.uk/ontology/doo/tin",
-      "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "https://digital.ceh.ac.uk/ontology/doo",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "tin",
-        "en" : "triangular irregular network (TIN)"
-      }
-    }, {
-      "iri" : "https://digital.ceh.ac.uk/ontology/doo/vector",
-      "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "https://digital.ceh.ac.uk/ontology/doo",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "vector",
-        "en" : "vector"
-      }
-    } ],
-    "attributes" : [ "external" ],
-    "id" : "93"
+    "superClasses" : [ "3" ]
   }, {
     "iri" : "http://purl.org/cerif/frapo/Grant",
     "baseIri" : "http://purl.org/cerif/frapo",
@@ -2175,29 +2063,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "37",
-    "superClasses" : [ "1" ]
-  }, {
-    "iri" : "https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringObject",
-    "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-    "instances" : 0,
-    "annotations" : {
-      "isDefinedBy" : [ {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "https://digital.ceh.ac.uk/ontology/doo",
-        "type" : "iri"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "EnvironmentalMonitoringObject"
-    },
-    "union" : [ "0", "42", "18" ],
-    "comment" : {
-      "en" : "Abstract class for environmental monitoring entities. Must be specialised into one of its subclasses."
-    },
-    "attributes" : [ "union", "external" ],
-    "id" : "7",
-    "superClasses" : [ "1" ]
+    "superClasses" : [ "3" ]
   }, {
     "iri" : "http://purl.org/spar/scoro/OrganizationalRole",
     "baseIri" : "http://purl.org/spar/scoro",
@@ -2228,20 +2094,6 @@
         "IRI-based" : "possessor"
       }
     }, {
-      "iri" : "http://purl.org/spar/scoro/contact-person",
-      "baseIri" : "http://purl.org/spar/scoro",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "http://purl.org/spar/scoro",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "contact-person"
-      }
-    }, {
       "iri" : "http://purl.org/spar/scoro/manager",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
@@ -2254,6 +2106,20 @@
       },
       "labels" : {
         "IRI-based" : "manager"
+      }
+    }, {
+      "iri" : "http://purl.org/spar/scoro/contact-person",
+      "baseIri" : "http://purl.org/spar/scoro",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "http://purl.org/spar/scoro",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "contact-person"
       }
     }, {
       "iri" : "http://purl.org/spar/scoro/college-head",
@@ -2298,20 +2164,6 @@
         "IRI-based" : "director"
       }
     }, {
-      "iri" : "http://purl.org/spar/scoro/administrator",
-      "baseIri" : "http://purl.org/spar/scoro",
-      "annotations" : {
-        "isDefinedBy" : [ {
-          "identifier" : "isDefinedBy",
-          "language" : "undefined",
-          "value" : "http://purl.org/spar/scoro",
-          "type" : "iri"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "administrator"
-      }
-    }, {
       "iri" : "http://purl.org/spar/scoro/programme-manager",
       "baseIri" : "http://purl.org/spar/scoro",
       "annotations" : {
@@ -2324,6 +2176,20 @@
       },
       "labels" : {
         "IRI-based" : "programme-manager"
+      }
+    }, {
+      "iri" : "http://purl.org/spar/scoro/administrator",
+      "baseIri" : "http://purl.org/spar/scoro",
+      "annotations" : {
+        "isDefinedBy" : [ {
+          "identifier" : "isDefinedBy",
+          "language" : "undefined",
+          "value" : "http://purl.org/spar/scoro",
+          "type" : "iri"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "administrator"
       }
     }, {
       "iri" : "http://purl.org/spar/scoro/participant",
@@ -2650,7 +2516,29 @@
     } ],
     "attributes" : [ "external" ],
     "id" : "67",
-    "superClasses" : [ "5" ]
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringObject",
+    "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "https://digital.ceh.ac.uk/ontology/doo",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "EnvironmentalMonitoringObject"
+    },
+    "union" : [ "2", "42", "18" ],
+    "comment" : {
+      "en" : "Abstract class for environmental monitoring entities. Must be specialised into one of its subclasses."
+    },
+    "attributes" : [ "union", "external" ],
+    "id" : "7",
+    "superClasses" : [ "3" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Organization",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -2824,14 +2712,14 @@
     "id" : "92",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "94",
+    "id" : "93",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "95",
+    "id" : "94",
     "type" : "owl:objectProperty"
   } ],
   "propertyAttribute" : [ {
-    "range" : "1",
+    "range" : "3",
     "domain" : "7",
     "attributes" : [ "object", "anonymous" ],
     "id" : "6"
@@ -2880,7 +2768,7 @@
   }, {
     "iri" : "http://purl.org/cerif/frapo/hasOutput",
     "baseIri" : "http://purl.org/cerif/frapo",
-    "range" : "1",
+    "range" : "3",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -2896,12 +2784,12 @@
     "attributes" : [ "object", "external" ],
     "id" : "19"
   }, {
-    "range" : "1",
-    "domain" : "0",
+    "range" : "3",
+    "domain" : "2",
     "attributes" : [ "object", "anonymous" ],
     "id" : "21"
   }, {
-    "range" : "1",
+    "range" : "3",
     "domain" : "10",
     "attributes" : [ "object", "anonymous" ],
     "id" : "22"
@@ -2936,7 +2824,7 @@
       "IRI-based" : "hasStartDate"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "34"
   }, {
     "iri" : "http://purl.org/cerif/frapo/hasGrantNumber",
@@ -2954,7 +2842,7 @@
       "IRI-based" : "hasGrantNumber"
     },
     "domain" : "36",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "35"
   }, {
     "iri" : "http://purl.org/cerif/frapo/awards",
@@ -2993,14 +2881,14 @@
     "attributes" : [ "object", "external" ],
     "id" : "39"
   }, {
-    "iri" : "http://purl.org/dc/terms/replaces",
+    "iri" : "http://purl.org/dc/terms/hasPart",
     "baseIri" : "http://purl.org/dc/terms",
     "range" : "42",
     "label" : {
-      "IRI-based" : "replaces"
+      "IRI-based" : "hasPart"
     },
     "domain" : "42",
-    "attributes" : [ "object", "allValues", "external" ],
+    "attributes" : [ "object", "external", "allValues" ],
     "id" : "44"
   }, {
     "iri" : "https://digital.ceh.ac.uk/ontology/doo/hasInput",
@@ -3027,12 +2915,12 @@
   }, {
     "iri" : "http://purl.org/dc/terms/replaces",
     "baseIri" : "http://purl.org/dc/terms",
-    "range" : "2",
+    "range" : "4",
     "label" : {
       "IRI-based" : "replaces"
     },
-    "domain" : "2",
-    "attributes" : [ "object", "allValues", "external" ],
+    "domain" : "4",
+    "attributes" : [ "object", "external", "allValues" ],
     "id" : "49"
   }, {
     "iri" : "http://purl.org/cerif/frapo/hasFunderIdentifier",
@@ -3050,42 +2938,42 @@
       "IRI-based" : "hasFunderIdentifier"
     },
     "domain" : "26",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "51"
   }, {
-    "iri" : "http://purl.org/dc/terms/hasPart",
+    "iri" : "http://purl.org/dc/terms/replaces",
     "baseIri" : "http://purl.org/dc/terms",
     "range" : "42",
     "label" : {
-      "IRI-based" : "hasPart"
+      "IRI-based" : "replaces"
     },
     "domain" : "42",
-    "attributes" : [ "object", "allValues", "external" ],
+    "attributes" : [ "object", "external", "allValues" ],
     "id" : "52"
   }, {
     "iri" : "http://purl.org/dc/terms/hasPart",
     "baseIri" : "http://purl.org/dc/terms",
-    "range" : "2",
+    "range" : "4",
     "label" : {
       "IRI-based" : "hasPart"
     },
-    "domain" : "2",
-    "attributes" : [ "object", "allValues", "external" ],
+    "domain" : "4",
+    "attributes" : [ "object", "external", "allValues" ],
     "id" : "53"
   }, {
-    "range" : "5",
+    "range" : "1",
     "domain" : "57",
     "attributes" : [ "object", "anonymous" ],
     "id" : "56"
   }, {
-    "range" : "5",
+    "range" : "1",
     "domain" : "54",
     "attributes" : [ "object", "anonymous" ],
     "id" : "58"
   }, {
     "iri" : "https://digital.ceh.ac.uk/ontology/doo/contains",
     "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-    "range" : "3",
+    "range" : "5",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -3098,31 +2986,31 @@
       "IRI-based" : "contains",
       "en" : "contains"
     },
-    "domain" : "2",
+    "domain" : "4",
     "attributes" : [ "object", "external" ],
     "id" : "61"
   }, {
-    "range" : "5",
+    "range" : "1",
     "domain" : "63",
     "attributes" : [ "object", "anonymous" ],
     "id" : "62"
   }, {
-    "range" : "5",
+    "range" : "1",
     "domain" : "65",
     "attributes" : [ "object", "anonymous" ],
     "id" : "64"
   }, {
-    "range" : "5",
+    "range" : "1",
     "domain" : "67",
     "attributes" : [ "object", "anonymous" ],
     "id" : "66"
   }, {
-    "range" : "5",
+    "range" : "1",
     "domain" : "60",
     "attributes" : [ "object", "anonymous" ],
     "id" : "68"
   }, {
-    "range" : "5",
+    "range" : "1",
     "domain" : "59",
     "attributes" : [ "object", "anonymous" ],
     "id" : "69"
@@ -3132,13 +3020,13 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "70"
   }, {
-    "range" : "1",
+    "range" : "3",
     "domain" : "37",
     "attributes" : [ "object", "anonymous" ],
     "id" : "71"
   }, {
-    "range" : "5",
-    "domain" : "4",
+    "range" : "1",
+    "domain" : "0",
     "attributes" : [ "object", "anonymous" ],
     "id" : "72"
   }, {
@@ -3185,7 +3073,7 @@
       "IRI-based" : "isDescribedByPublication",
       "en" : "is described by publication"
     },
-    "domain" : "1",
+    "domain" : "3",
     "attributes" : [ "object", "external" ],
     "id" : "75"
   }, {
@@ -3222,7 +3110,7 @@
       "IRI-based" : "hasEndDate"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "77"
   }, {
     "iri" : "https://digital.ceh.ac.uk/ontology/doo/originatingGrant",
@@ -3243,7 +3131,7 @@
       "IRI-based" : "originatingGrant",
       "en" : "originating grant"
     },
-    "domain" : "1",
+    "domain" : "3",
     "attributes" : [ "object", "external" ],
     "id" : "78"
   }, {
@@ -3318,24 +3206,24 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "84"
   }, {
-    "range" : "0",
+    "range" : "7",
     "domain" : "10",
     "attributes" : [ "object", "anonymous" ],
     "id" : "85"
   }, {
-    "range" : "7",
+    "range" : "2",
     "domain" : "10",
     "attributes" : [ "object", "anonymous" ],
     "id" : "86"
   }, {
-    "iri" : "http://purl.org/dc/terms/hasPart",
+    "iri" : "http://purl.org/dc/terms/type",
     "baseIri" : "http://purl.org/dc/terms",
-    "range" : "3",
+    "range" : "12",
     "label" : {
-      "IRI-based" : "hasPart"
+      "IRI-based" : "type"
     },
-    "domain" : "3",
-    "attributes" : [ "object", "allValues", "external" ],
+    "domain" : "5",
+    "attributes" : [ "object", "external", "allValues" ],
     "id" : "87"
   }, {
     "iri" : "http://purl.org/cerif/frapo/funds",
@@ -3356,24 +3244,24 @@
     "attributes" : [ "object", "external" ],
     "id" : "81"
   }, {
-    "iri" : "http://purl.org/dc/terms/type",
+    "iri" : "http://purl.org/dc/terms/hasPart",
     "baseIri" : "http://purl.org/dc/terms",
-    "range" : "12",
+    "range" : "5",
     "label" : {
-      "IRI-based" : "type"
+      "IRI-based" : "hasPart"
     },
-    "domain" : "3",
-    "attributes" : [ "object", "allValues", "external" ],
+    "domain" : "5",
+    "attributes" : [ "object", "external", "allValues" ],
     "id" : "88"
   }, {
     "iri" : "http://purl.org/dc/terms/replaces",
     "baseIri" : "http://purl.org/dc/terms",
-    "range" : "3",
+    "range" : "5",
     "label" : {
       "IRI-based" : "replaces"
     },
-    "domain" : "3",
-    "attributes" : [ "object", "allValues", "external" ],
+    "domain" : "5",
+    "attributes" : [ "object", "external", "allValues" ],
     "id" : "89"
   }, {
     "iri" : "https://digital.ceh.ac.uk/ontology/doo/utilises",
@@ -3399,14 +3287,14 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "91"
   }, {
-    "range" : "0",
+    "range" : "2",
     "domain" : "37",
     "attributes" : [ "object", "anonymous" ],
     "id" : "92"
   }, {
     "iri" : "http://purl.org/spar/pro/withRole",
     "baseIri" : "http://purl.org/spar/pro",
-    "range" : "5",
+    "range" : "1",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -3420,16 +3308,22 @@
     },
     "domain" : "55",
     "attributes" : [ "object", "external" ],
-    "id" : "94"
+    "id" : "93"
   }, {
     "iri" : "https://digital.ceh.ac.uk/ontology/doo/spatialRepresentationType",
     "baseIri" : "https://digital.ceh.ac.uk/ontology/doo",
-    "range" : "93",
+    "range" : "12",
     "annotations" : {
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
         "language" : "undefined",
         "value" : "https://digital.ceh.ac.uk/ontology/doo",
+        "type" : "iri"
+      } ],
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://defs.opengis.net/prez/catalogs/ogc-cat:hosted/col/defisotc211org:codesets/it1/codeset:SpatialRepresentationTypeCode",
         "type" : "iri"
       } ]
     },
@@ -3438,7 +3332,10 @@
       "en" : "spatial representation type"
     },
     "domain" : "40",
+    "comment" : {
+      "en" : "Values should be concepts from the ISO 19115 SpatialRepresentationTypeCode codelist published by OGC."
+    },
     "attributes" : [ "object", "external" ],
-    "id" : "95"
+    "id" : "94"
   } ]
 }

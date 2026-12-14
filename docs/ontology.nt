@@ -1,5 +1,5 @@
 <https://digital.ceh.ac.uk/ontology/doo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://digital.ceh.ac.uk/ontology/doo> <http://www.w3.org/2002/07/owl#versionIRI> <https://digital.ceh.ac.uk/ontology/doo/0.3.3/> .
+<https://digital.ceh.ac.uk/ontology/doo> <http://www.w3.org/2002/07/owl#versionIRI> <https://digital.ceh.ac.uk/ontology/doo/0.3.4/> .
 <https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/dc/terms/abstract> "A complex web of people, places, tools and funding underpins environmental science research, and this landscape is welcoming an ever-broader range of research output types that goes far beyond written publications and datasets. Community engagement events, software, scientific models and laboratory protocols, to name but a few, can now be recorded in online catalogues and along with metadata.  Describing and connecting research outputs robustly is key to making them discoverable and reusable by humans and machines, which benefits researchers and the scientific community by increasing the impact and reach of research outputs, showcasing existing infrastructure and encouraging multidisciplinary collaboration. At the UK Centre for Ecology & Hydrology (UKCEH) we have developed the Digital Objects Ontology (DOO) to improve how environmental research outputs are described and connected in online catalogues."@en .
 <https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/dc/terms/contributor> _:genid1 .
 _:genid1 <https://schema.org/name> "Helen Mair Rawsthorne" .
@@ -26,7 +26,7 @@ _:genid5 <http://xmlns.com/foaf/0.1/homepage> <https://www.ceh.ac.uk/> .
 <https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/dc/terms/description> "[Disclaimer: this is a beta version of the Digital Objects Ontology. The namespace has not yet been assigned.] This ontology allows describing diverse research outputs (articles, datasets, methods, workflows, etc.), the projects that allowed the creation of the outputs, the grants that funded the projects, the environmental monitoring facilities, programmes and networks that provided the data, the people and organisations who contributed to the projects and outputs, and their roles."@en .
 <https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/dc/terms/issued> "2025-08-18"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/dc/terms/license> <https://opensource.org/license/MIT> .
-<https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/dc/terms/modified> "2026-10-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/dc/terms/modified> "2026-12-14"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/dc/terms/publisher> _:genid6 .
 _:genid6 <https://schema.org/url> <https://www.ceh.ac.uk/> .
 _:genid6 <https://schema.org/name> "UK Centre for Ecology & Hydrology"@en .
@@ -35,7 +35,7 @@ _:genid6 <https://schema.org/identifier> <https://ror.org/00pggkr55> .
 <https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/vocab/vann/preferredNamespacePrefix> "doo" .
 <https://digital.ceh.ac.uk/ontology/doo> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://digital.ceh.ac.uk/ontology/doo/" .
 <https://digital.ceh.ac.uk/ontology/doo> <http://www.w3.org/2000/01/rdf-schema#label> "Digital Objects Ontology"@en .
-<https://digital.ceh.ac.uk/ontology/doo> <http://www.w3.org/2002/07/owl#versionInfo> "0.3.3" .
+<https://digital.ceh.ac.uk/ontology/doo> <http://www.w3.org/2002/07/owl#versionInfo> "0.3.4" .
 <https://digital.ceh.ac.uk/ontology/doo> <https://schema.org/codeRepository> <https://github.com/NERC-CEH/digital-objects-ontology> .
 <https://digital.ceh.ac.uk/ontology/doo> <https://schema.org/funder> <https://ror.org/00pggkr55> .
 <https://digital.ceh.ac.uk/ontology/doo> <https://schema.org/funder> <https://ror.org/02b5d8509> .
@@ -300,9 +300,12 @@ _:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/ns/dcat#Dataset> .
 _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://digital.ceh.ac.uk/ontology/doo/spatialRepresentationType> <http://www.w3.org/2000/01/rdf-schema#range> <https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> .
+<https://digital.ceh.ac.uk/ontology/doo/spatialRepresentationType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://www.w3.org/2004/02/skos/core#Concept> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://digital.ceh.ac.uk/ontology/doo/spatialRepresentationType> <http://www.w3.org/2000/01/rdf-schema#comment> "Values should be concepts from the ISO 19115 SpatialRepresentationTypeCode codelist published by OGC."@en .
 <https://digital.ceh.ac.uk/ontology/doo/spatialRepresentationType> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://digital.ceh.ac.uk/ontology/doo> .
 <https://digital.ceh.ac.uk/ontology/doo/spatialRepresentationType> <http://www.w3.org/2000/01/rdf-schema#label> "spatial representation type"@en .
+<https://digital.ceh.ac.uk/ontology/doo/spatialRepresentationType> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://defs.opengis.net/prez/catalogs/ogc-cat:hosted/col/defisotc211org:codesets/it1/codeset:SpatialRepresentationTypeCode> .
 # 
 # https://digital.ceh.ac.uk/ontology/doo/triggers
 <https://digital.ceh.ac.uk/ontology/doo/triggers> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -437,7 +440,6 @@ _:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <http://purl.org/spar/scoro/ProjectRole> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/spar/scoro> .
 # 
 # http://www.w3.org/2004/02/skos/core#Concept
-<http://www.w3.org/2004/02/skos/core#Concept> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 # 
 # http://www.w3.org/ns/dcat#Dataset
 <http://www.w3.org/ns/dcat#Dataset> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -579,11 +581,6 @@ _:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringProgramme> <http://www.w3.org/2000/01/rdf-schema#comment> "A planned and managed long-term initiative that defines the objectives, scope, methods, and resources for carrying out environmental monitoring over a defined period of time, typically realised through one or more monitoring networks, activities, or facilities."@en .
 <https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringProgramme> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://digital.ceh.ac.uk/ontology/doo> .
 <https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringProgramme> <http://www.w3.org/2000/01/rdf-schema#label> "Environmental monitoring programme"@en .
-# 
-# https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation
-<https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://digital.ceh.ac.uk/ontology/doo> .
-<https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> <http://www.w3.org/2000/01/rdf-schema#label> "spatial representation"@en .
 # 
 # 
 # 
@@ -1189,47 +1186,11 @@ _:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <http://purl.org/spar/scoro/workpackage-leader> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/spar/scoro/ProjectRole> .
 <http://purl.org/spar/scoro/workpackage-leader> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/spar/scoro> .
 # 
-# https://digital.ceh.ac.uk/ontology/doo/grid
-<https://digital.ceh.ac.uk/ontology/doo/grid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://digital.ceh.ac.uk/ontology/doo/grid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> .
-<https://digital.ceh.ac.uk/ontology/doo/grid> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://digital.ceh.ac.uk/ontology/doo> .
-<https://digital.ceh.ac.uk/ontology/doo/grid> <http://www.w3.org/2000/01/rdf-schema#label> "grid"@en .
-# 
-# https://digital.ceh.ac.uk/ontology/doo/stereoModel
-<https://digital.ceh.ac.uk/ontology/doo/stereoModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://digital.ceh.ac.uk/ontology/doo/stereoModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> .
-<https://digital.ceh.ac.uk/ontology/doo/stereoModel> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://digital.ceh.ac.uk/ontology/doo> .
-<https://digital.ceh.ac.uk/ontology/doo/stereoModel> <http://www.w3.org/2000/01/rdf-schema#label> "stereo model"@en .
-# 
-# https://digital.ceh.ac.uk/ontology/doo/textTable
-<https://digital.ceh.ac.uk/ontology/doo/textTable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://digital.ceh.ac.uk/ontology/doo/textTable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> .
-<https://digital.ceh.ac.uk/ontology/doo/textTable> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://digital.ceh.ac.uk/ontology/doo> .
-<https://digital.ceh.ac.uk/ontology/doo/textTable> <http://www.w3.org/2000/01/rdf-schema#label> "text table"@en .
-# 
-# https://digital.ceh.ac.uk/ontology/doo/tin
-<https://digital.ceh.ac.uk/ontology/doo/tin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://digital.ceh.ac.uk/ontology/doo/tin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> .
-<https://digital.ceh.ac.uk/ontology/doo/tin> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://digital.ceh.ac.uk/ontology/doo> .
-<https://digital.ceh.ac.uk/ontology/doo/tin> <http://www.w3.org/2000/01/rdf-schema#label> "triangular irregular network (TIN)"@en .
-# 
-# https://digital.ceh.ac.uk/ontology/doo/vector
-<https://digital.ceh.ac.uk/ontology/doo/vector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://digital.ceh.ac.uk/ontology/doo/vector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> .
-<https://digital.ceh.ac.uk/ontology/doo/vector> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://digital.ceh.ac.uk/ontology/doo> .
-<https://digital.ceh.ac.uk/ontology/doo/vector> <http://www.w3.org/2000/01/rdf-schema#label> "vector"@en .
-# 
-# https://digital.ceh.ac.uk/ontology/doo/video
-<https://digital.ceh.ac.uk/ontology/doo/video> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://digital.ceh.ac.uk/ontology/doo/video> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation> .
-<https://digital.ceh.ac.uk/ontology/doo/video> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://digital.ceh.ac.uk/ontology/doo> .
-<https://digital.ceh.ac.uk/ontology/doo/video> <http://www.w3.org/2000/01/rdf-schema#label> "video"@en .
-# 
-_:genid42 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring facility may have a child facility"@en .
-_:genid43 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows genealogy links to be  modelled. This relation reflects that an environmental monitoring programme may be superseded by another one."@en .
-_:genid44 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring programme may have a child programme"@en .
-_:genid45 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows genealogy links to be  modelled. This relation reflects that an environmental monitoring network may be superseded by another one."@en .
-_:genid46 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring network may have a child network"@en .
+_:genid42 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring network may have a child network"@en .
+_:genid43 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring facility may have a child facility"@en .
+_:genid44 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows genealogy links to be  modelled. This relation reflects that an environmental monitoring programme may be superseded by another one."@en .
+_:genid45 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring programme may have a child programme"@en .
+_:genid46 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows genealogy links to be  modelled. This relation reflects that an environmental monitoring network may be superseded by another one."@en .
 _:genid47 <http://www.w3.org/2000/01/rdf-schema#comment> "Allows genealogy links to be  modelled. This relation reflects that an environmental monitoring facility may be superseded by another one."@en .
 # 
 # 

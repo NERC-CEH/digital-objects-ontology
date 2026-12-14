@@ -199,31 +199,31 @@
   "@id" : "_:genid42",
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring facility may have a child facility"
+    "@value" : "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring network may have a child network"
   } ]
 }, {
   "@id" : "_:genid43",
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Allows genealogy links to be  modelled. This relation reflects that an environmental monitoring programme may be superseded by another one."
+    "@value" : "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring facility may have a child facility"
   } ]
 }, {
   "@id" : "_:genid44",
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring programme may have a child programme"
+    "@value" : "Allows genealogy links to be  modelled. This relation reflects that an environmental monitoring programme may be superseded by another one."
   } ]
 }, {
   "@id" : "_:genid45",
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Allows genealogy links to be  modelled. This relation reflects that an environmental monitoring network may be superseded by another one."
+    "@value" : "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring programme may have a child programme"
   } ]
 }, {
   "@id" : "_:genid46",
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Allows hierarchies to be modelled. For example, this relation reflects that an environmental monitoring network may have a child network"
+    "@value" : "Allows genealogy links to be  modelled. This relation reflects that an environmental monitoring network may be superseded by another one."
   } ]
 }, {
   "@id" : "_:genid47",
@@ -1845,7 +1845,7 @@
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-10-05"
+    "@value" : "2026-12-14"
   } ],
   "http://purl.org/dc/terms/publisher" : [ {
     "@id" : "_:genid6"
@@ -1865,10 +1865,10 @@
     "@value" : "Digital Objects Ontology"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo/0.3.3/"
+    "@id" : "https://digital.ceh.ac.uk/ontology/doo/0.3.4/"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.3.3"
+    "@value" : "0.3.4"
   } ],
   "https://schema.org/codeRepository" : [ {
     "@id" : "https://github.com/NERC-CEH/digital-objects-ontology"
@@ -1990,16 +1990,6 @@
     "@id" : "_:genid41"
   } ]
 }, {
-  "@id" : "https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "spatial representation"
-  } ]
-}, {
   "@id" : "https://digital.ceh.ac.uk/ontology/doo/contains",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -2014,19 +2004,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://digital.ceh.ac.uk/ontology/doo/EnvironmentalMonitoringFacility"
-  } ]
-}, {
-  "@id" : "https://digital.ceh.ac.uk/ontology/doo/grid",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "grid"
   } ]
 }, {
   "@id" : "https://digital.ceh.ac.uk/ontology/doo/hasInput",
@@ -2114,6 +2091,10 @@
 }, {
   "@id" : "https://digital.ceh.ac.uk/ontology/doo/spatialRepresentationType",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Values should be concepts from the ISO 19115 SpatialRepresentationTypeCode codelist published by OGC."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "_:genid19"
   } ],
@@ -2125,46 +2106,10 @@
     "@value" : "spatial representation type"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation"
-  } ]
-}, {
-  "@id" : "https://digital.ceh.ac.uk/ontology/doo/stereoModel",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation"
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "stereo model"
-  } ]
-}, {
-  "@id" : "https://digital.ceh.ac.uk/ontology/doo/textTable",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "text table"
-  } ]
-}, {
-  "@id" : "https://digital.ceh.ac.uk/ontology/doo/tin",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "triangular irregular network (TIN)"
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://defs.opengis.net/prez/catalogs/ogc-cat:hosted/col/defisotc211org:codesets/it1/codeset:SpatialRepresentationTypeCode"
   } ]
 }, {
   "@id" : "https://digital.ceh.ac.uk/ontology/doo/triggers",
@@ -2193,32 +2138,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid25"
-  } ]
-}, {
-  "@id" : "https://digital.ceh.ac.uk/ontology/doo/vector",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "vector"
-  } ]
-}, {
-  "@id" : "https://digital.ceh.ac.uk/ontology/doo/video",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo/SpatialRepresentation"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#isDefinedBy" : [ {
-    "@id" : "https://digital.ceh.ac.uk/ontology/doo"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "video"
   } ]
 }, {
   "@id" : "https://schema.org/affiliation",
